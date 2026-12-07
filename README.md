@@ -1,5 +1,7 @@
 # NewTab++
 
+[![NewTab++: screenshot of the extension](social-preview.png)](https://chromewebstore.google.com/detail/newtab++/kjmkkbgkkcobcmepmdljdfdfanmmhjjp)
+
 > **Minimalistic gateway to the interwebs**
 
 NewTab++ Extension for Google Chrome
